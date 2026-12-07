@@ -1,0 +1,175 @@
+Delivered-To: faridah.nabukeera@stud.umu.ac.ug
+Received: by 2002:ab3:f148:0:b0:670:f78:ad7d with SMTP id x8csp1018231qno;
+        Fri, 4 Dec 2026 00:26:39 -0800 (PST)
+X-Received: by 2002:a05:6122:8c8d:b0:5f0:1bc4:ba06 with SMTP id 71dfb90a1353d-5f01cdfaa6emr1183941e0c.2.1796372799767;
+        Fri, 04 Dec 2026 00:26:39 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1796372799; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=ZPcpvMm9aiSBTR7rOU1fnQHKZbDtiN7krmc5o61TdYgL25UW+GX2JiFx3oyGhKZeMz
+         +VQtEPd83LyNodYtftypEJVbWEMYsV3vYuIjuzCa5NUyW1/mkmGLvQikMEg65uy/KrkT
+         EIVkuT7M+Le9Y/oWh9wM4VsIubARP0hUr7/3YfyIViVKv5u9pMv7OtCKHZTUVi8tWBz3
+         l8MliOMgAqohShzGPpSvy5x3+gPJMzvwOtiJ+P7e06jp+jc0+1NTnOGxNrUyAmap4iCs
+         mqb+JnQ+FU5WsOcTa5N20GA/wKQfGnLN7m1N73GaYOSMR/WBblPATEaWqmWMGtmgbI8E
+         8mTQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=0txcQb8DwTZZ7YT+niShkIU+cbnvvCee/1imLLQ95c0=;
+        fh=nWB2ixFZ4Sdc0g3bE+MdsYDbi0D/PKrkOzmgHMn6j7E=;
+        b=VSIIJggVIKowospHEgwad6wJ6v2VsRkO/L3I3qtPtuTfVVvi8n9gZIRqxe+tLWOnzM
+         rDQISOEhmjZLv5r6GGa6qe+CCC8l6sOnKAXxZHADCkpCfO1wySZbKHkNQwQnJBnMkHhO
+         XC1cwT/0xIKeVZGe8pM2/UcG5O2a6341xY84VNjR/SqYrEBJ+ewERD0PXb1c0JbAv+Qn
+         OC25lQv+0DX6pQKXxbHFXS2EcREqm3z9YMIafC/Boco1W3MQkfW+RSRIs1Lh48V2FpXo
+         IRJL3HtLvHhx6gCCbjR1au6HpFmAfIEHZYh9RDz4sDGmAZwxx6ktoHchT5OybMgeZerW
+         SCZw==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=krGq1dYh;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of nabnabfashionhouse@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=nabnabfashionhouse@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=fail header.i=@stud.umu.ac.ug
+Return-Path: <nabnabfashionhouse@gmail.com>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com. [209.85.220.65])
+        by mx.google.com with SMTPS id 71dfb90a1353d-5f01d56750bsor158133e0c.1.2026.12.04.00.26.39
+        for <faridah.nabukeera@stud.umu.ac.ug>
+        (Google Transport Security);
+        Fri, 04 Dec 2026 00:26:39 -0800 (PST)
+Received-SPF: pass (google.com: domain of nabnabfashionhouse@gmail.com designates 209.85.220.65 as permitted sender) client-ip=209.85.220.65;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=krGq1dYh;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of nabnabfashionhouse@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=nabnabfashionhouse@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=fail header.i=@stud.umu.ac.ug
+ARC-Seal: i=1; a=rsa-sha256; t=1796372799; cv=none;
+        d=google.com; s=arc-20260327;
+        b=pX/h0ojcYP3YLU35qMymQjS3IjoSEtr3QdebtTLdn2+9+51cFiped8s36ngbtGNpoj
+         FtIZE4fdZGalVHbB+TUZfm535P7ZqmmMscBFC7lYTGRIZN0F9apnEcT8DrqoNM2aejQl
+         PzGqkpBHWWp4JrQuehxAEgzJP4SDx7EY9aA0yNUjpyIOK/gT2+l3m8NSGQxjq5JK2QEX
+         f+zLg8WduaSlABFi70LEssNtfXnPbEzLpPjWPJKtqcZXrAdXkMSILO9v/MJJk9UbGOe/
+         qrdVZtVg0Vx0BhqRTALgotpIT09yc7Ni6p6/fTbs2L9ylJp7tjbqsVEncjt+M5GBsKLh
+         FWQw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=0txcQb8DwTZZ7YT+niShkIU+cbnvvCee/1imLLQ95c0=;
+        fh=nWB2ixFZ4Sdc0g3bE+MdsYDbi0D/PKrkOzmgHMn6j7E=;
+        b=Ga3jkFqRtbrSSlm+1d0EJJcHWzxWIsQT82PT3MCtvQdp5xd1GW6vL5qjP67cBhg/Jl
+         nvBqiveBfPyryO2eAJI63RymUraZ2i0gJ5s7Dszw/HO143a4/7JzgSo+36h5GNWbUbzs
+         I5gjtSWP67LoMYs3WnhtSNijysLJz6LDDiA9cbvhbqipn8dsLAgcKC6epPVkjlXEgqDw
+         XIaH4v3UqdGznQSctzT4Adnr+KTzTQdqiUU6jrzz0z1xnx/1k2VlX1ALU07ho0/D3XxB
+         WGprXdhZIBC9P942J5P1Y7l4u6ywQA4Q/OAJrvibrAPlXlhTdUlEtbMAZKIHskXOv9Qc
+         YVIg==;
+        darn=stud.umu.ac.ug
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1796372799; x=1796977599; darn=stud.umu.ac.ug;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=0txcQb8DwTZZ7YT+niShkIU+cbnvvCee/1imLLQ95c0=;
+        b=krGq1dYhUMAIy+M6CI6RKXkfajAgSuaf5nrXXDOhIGWFc+ZK07BIbwCjAg6w4e9jFO
+         2C/la8kV4+VBJTDnL77j/jhWI91lH8/AuncND8pVGtbw7nA9eQbFBA6yhpd66jJe2TEn
+         JdMAC/4kzgFVsGJh4B5dHEIIWCsZgEMnG5PjaLX120Kvn6K9N694SHU+72Gl7DfqEPJJ
+         VR2gpG1cHhF7bsyR9Jrcl7PF9D43K9qJCAAPp4GwAWMM2pGnUzO+V/AczIkUeoQTczoM
+         E9X63ny7UEfOsJwjRkrb+8D+mlWoOKHDEZyarLT2BCEBNuHTuGxLp8lUWnprHHH/Wl3x
+         b6vw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796372799; x=1796977599;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=0txcQb8DwTZZ7YT+niShkIU+cbnvvCee/1imLLQ95c0=;
+        b=DHNp+h1W4urjhA2LntMQDuXcej5EcgEHQGDY+XZL8qkOiwFv2vYfpHVft2BHo2M2X5
+         7xWP/INLXbNRTxVsWfQZv1ND78S8ySUwIGw/jw47c2X6AifXqdD8461yazK2OTCCZDZj
+         lVw11z2ImFjMySQVf08qGTZa3aaAkQC8178tcsCAJEB/Fz7JCnuGrzKeIx47SJWUosqU
+         b6YNx4suC24P96Dqiy9q5k1BdrNb+/8KKZSvcxTjQEpD0c9yaZJGXPfX7ZG39pf4dGMf
+         azY6TkTaah4rLVVFymGzTA0VL9aovkJgfKWPuaQ4D9oLgfzvLDsWKNSnvHcH3EXjUUbl
+         zteQ==
+X-Gm-Message-State: AB4q+uGl8P8Ju/c/1SIIu6o1Hac7JHhNUUAHj0MkU6zyDYpIwCFbMzOq
+	5dQAb9FD4EkXkn3GQSPDXeH8pEq82ZtpsuVcdnTT9noVmwvwNiuVFT9w6Lle+cITvX0uSiBHwRn
+	z0dI4glgnIv9/BizoWN9c/PQ5iAj23kxrVSu/nQjGrw==
+X-Gm-Gg: AZFdTZdzWzb1jw8vgQei198XEkEh3oeNpEPeeqhsW3pBN3rdGzAbksoD6UJnuUUATN3
+	YsLFl8mzfS7f+pHxLeCjJu9iUw5gdxn4Yp1eJXNhHZbcF5aqJrfE8iWP14z7+19DLez6T+lhTP/
+	lf8TyvrR0cQ9CW8vyIad01s6el43OZmzHNEKOMJo03OEqtuUaES5bdXbotHjKturpcXq5Ukqt0y
+	7tr8myqoB5UizkTQe5PMtr0Nv1AZb3tvL9zqO/xOIkiWx9DGHDmoc0r9/lagJSmQHEnNXCbN5u6
+	qNAv3L3vIFlhaiv9+pmNgvtuxl8b9fR/lGtcnX2ICrZgB89Sj31iSwW42DYisNJ4BLq9QcxfnvK
+	lAtD0v4250WR0BP8aFaQFhyUl90Ny/tsiTKwACIBKa7s=
+X-Received: by 2002:a05:6122:2194:b0:5db:4749:1737 with SMTP id
+ 71dfb90a1353d-5f01cf924aamr1156407e0c.4.1796372799183; Fri, 04 Dec 2026
+ 00:26:39 -0800 (PST)
+MIME-Version: 1.0
+References: <CANn+F53aBWqk-0nLCSg0FOVvGq_wpRs7DO4tppZHtSTwpAhOZw@mail.gmail.com>
+In-Reply-To: <CANn+F53aBWqk-0nLCSg0FOVvGq_wpRs7DO4tppZHtSTwpAhOZw@mail.gmail.com>
+From: Nabnab Fashion House <nabnabfashionhouse@gmail.com>
+Date: Fri, 4 Dec 2026 11:26:27 +0300
+X-Gm-Features: Aa3M54p5CkxtEX-EgJSP8WKiBBuW2pvhbaloMaUh0aUEZmiFlaxb6UkOaN3i7Fk
+Message-ID: <CALMd-ULZsR9m1sQDo=pu5+UAf5UL1Tmb5JeSKX6aQZcYgSwnKA@mail.gmail.com>
+Subject: Re: Request for Permission to Use Business Information for an
+ Academic purposes.
+To: Nabukeera Faridah <faridah.nabukeera@stud.umu.ac.ug>
+Content-Type: multipart/alternative; boundary="000000000000945fc40661caa232"
+
+--000000000000945fc40661caa232
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Nabukeera Faridah,
+
+I am pleased to inform you that your request has been approved. Nabnab
+Fashion House permits you to use the relevant business information,
+products, and services for the purpose of developing and presenting your
+academic website.
+
+We appreciate your interest in showcasing our business through your
+technical skills and creativity. We are happy to support your academic
+development by providing the relevant information you need.
+
+For further communication and the sharing of relevant business information,
+you may contact me through our official business number:
+
+Business Contact Number: +256703487398
+
+I also advise you to refer to and use information, product photographs,
+videos, and other relevant content available on our official TikTok page
+(Nabnab Fashion House) for additional details about our products, services
+and business activities.
+
+We trust that this project will provide you with valuable practical
+experience while positively representing Nabnab Fashion House.
+
+Thank you for choosing our business, and we wish you success in your
+academic assessment.
+
+Yours sincerely,
+Nankya Rehema,
+Chief Executive Officer (CEO)
+
+--000000000000945fc40661caa232
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"auto"><div>Dear Nabukeera Faridah,<div dir=3D"auto"><br></div><=
+div dir=3D"auto">I am pleased to inform you that your request has been appr=
+oved. Nabnab Fashion House permits you to use the relevant business informa=
+tion, products, and services for the purpose of developing and presenting y=
+our academic website.</div><div dir=3D"auto"><br></div><div dir=3D"auto">We=
+ appreciate your interest in showcasing our business through your technical=
+ skills and creativity. We are happy to support your academic development b=
+y providing the relevant information you need.</div><div dir=3D"auto"><br><=
+/div><div dir=3D"auto">For further communication and the sharing of relevan=
+t business information, you may contact me through our official business nu=
+mber:</div><div dir=3D"auto"><br></div><div dir=3D"auto">Business Contact N=
+umber: +256703487398</div><div dir=3D"auto"><br></div><div dir=3D"auto">I a=
+lso advise you to refer to and use information, product photographs, videos=
+, and other relevant content available on our official TikTok page (Nabnab =
+Fashion House) for additional details about our products, services and busi=
+ness activities.</div><div dir=3D"auto"><br></div><div dir=3D"auto">We trus=
+t that this project will provide you with valuable practical experience whi=
+le positively representing Nabnab Fashion House.</div><div dir=3D"auto"><br=
+></div><div dir=3D"auto">Thank you for choosing our business, and we wish y=
+ou success in your academic assessment.</div><div dir=3D"auto"><br></div><d=
+iv dir=3D"auto">Yours sincerely,</div><div dir=3D"auto">Nankya Rehema,</div=
+><div dir=3D"auto">Chief Executive Officer (CEO)</div></div></div>
+
+--000000000000945fc40661caa232--
